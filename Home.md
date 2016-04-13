@@ -1,3 +1,4 @@
+###* [Angular-directive](https://github.com/PoplarK/grocery/tree/master/angular_directive) -- Angular指令的基本解释
 ###* [IE-environment](https://github.com/PoplarK/grocery/tree/master/IE-environment) -- 多种IE版本的测试环境(vagrant)
 ###* [Jasmine](https://github.com/PoplarK/grocery/blob/master/jasmine) -- 初试Jasmine测试框架
 ###* [Middle](https://github.com/PoplarK/grocery/tree/master/middle) -- CSS 水平，垂直居中
