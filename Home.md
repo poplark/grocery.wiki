@@ -1,5 +1,5 @@
 ### * [Aliyun](https://github.com/PoplarK/grocery/tree/master/aliyun) -- Aliyun ECS 云服务器初步配置
-### * [Angular2](https://github.com/poplark/grocery/tree/master/angular2) -- Angular2
+### * [Angular2](https://github.com/poplark/grocery/tree/master/angular2) -- Angular 2.x/4.x
 ### * [Angular-directive](https://github.com/PoplarK/grocery/tree/master/angular_directive) -- Angular指令的基本解释
 ### * [Git-Bare-Repository](https://github.com/PoplarK/grocery/tree/master/git_bare_repository) -- Git 祼仓库 (Bare Respository)
 ### * [IE-environment](https://github.com/PoplarK/grocery/tree/master/IE-environment) -- 多种IE版本的测试环境(vagrant)
